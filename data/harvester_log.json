@@ -2,7 +2,7 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 5925 chars"
+    "message": "Fetched 5902 chars"
   },
   {
     "status": "success",
@@ -10,24 +10,24 @@
     "message": "Fetched 5344 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Revolver Magazine",
-    "message": "403 Client Error: Forbidden for url: https://www.revolvermag.com/"
+    "message": "Fetched 2530 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7390 chars"
+    "message": "Fetched 7651 chars"
   },
   {
     "status": "success",
     "source": "Sputnikmusic",
-    "message": "Fetched 8350 chars"
+    "message": "Fetched 8283 chars"
   },
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14792 chars"
+    "message": "Fetched 14598 chars"
   },
   {
     "status": "success",
@@ -47,7 +47,7 @@
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 14048 chars"
+    "message": "Fetched 14174 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3898 chars"
+    "message": "Fetched 3961 chars"
   },
   {
     "status": "error",
@@ -65,9 +65,9 @@
     "message": "403 Client Error: Forbidden for url: https://www.rateyourmusic.com/"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "AltCorner",
-    "message": "Fetched 5427 chars"
+    "message": "403 Client Error: Forbidden for url: https://altcorner.com/"
   },
   {
     "status": "error",
@@ -77,12 +77,12 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 7032 chars"
+    "message": "Fetched 6929 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Invisible Oranges",
-    "message": "403 Client Error: Forbidden for url: https://www.invisibleoranges.com/"
+    "message": "Fetched 5992 chars"
   },
   {
     "status": "success",
@@ -112,12 +112,12 @@
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8242 chars"
+    "message": "Fetched 8259 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4312 chars"
+    "message": "Fetched 4239 chars"
   },
   {
     "status": "success",
@@ -142,6 +142,6 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8153 chars"
+    "message": "Fetched 8290 chars"
   }
 ]
