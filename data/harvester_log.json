@@ -2,37 +2,37 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 5902 chars"
+    "message": "Fetched 6135 chars"
   },
   {
     "status": "success",
     "source": "Twangville",
-    "message": "Fetched 5344 chars"
+    "message": "Fetched 5811 chars"
   },
   {
     "status": "success",
     "source": "Revolver Magazine",
-    "message": "Fetched 2530 chars"
+    "message": "Fetched 2647 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7651 chars"
+    "message": "Fetched 7315 chars"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "Sputnikmusic",
-    "message": "Fetched 8283 chars"
+    "message": "403 Client Error: Forbidden for url: https://www.sputnikmusic.com/"
   },
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14598 chars"
+    "message": "Fetched 14046 chars"
   },
   {
     "status": "success",
     "source": "Drowned in Sound",
-    "message": "Fetched 3572 chars"
+    "message": "Fetched 3662 chars"
   },
   {
     "status": "error",
@@ -42,22 +42,22 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 11189 chars"
+    "message": "Fetched 11198 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 14174 chars"
+    "message": "Fetched 13832 chars"
   },
   {
     "status": "success",
     "source": "Blabbermouth",
-    "message": "Fetched 749 chars"
+    "message": "Fetched 709 chars"
   },
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3961 chars"
+    "message": "Fetched 4040 chars"
   },
   {
     "status": "error",
@@ -77,12 +77,12 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 6929 chars"
+    "message": "Fetched 7870 chars"
   },
   {
     "status": "success",
     "source": "Invisible Oranges",
-    "message": "Fetched 5992 chars"
+    "message": "Fetched 5900 chars"
   },
   {
     "status": "success",
@@ -92,42 +92,42 @@
   {
     "status": "success",
     "source": "KEXP Blog/Reviews",
-    "message": "Fetched 7221 chars"
+    "message": "Fetched 7320 chars"
   },
   {
     "status": "success",
     "source": "Maximum Rocknroll (MRR)",
-    "message": "Fetched 6672 chars"
+    "message": "Fetched 6922 chars"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "Profane Existence",
-    "message": "Fetched 283 chars"
+    "message": "502 Server Error: Bad Gateway for url: https://profaneexistence.com/"
   },
   {
     "status": "success",
     "source": "Aquarium Drunkard",
-    "message": "Fetched 11505 chars"
+    "message": "Fetched 11437 chars"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8259 chars"
+    "message": "Fetched 7992 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4239 chars"
+    "message": "Fetched 4223 chars"
   },
   {
     "status": "success",
     "source": "Illustrate Magazine",
-    "message": "Fetched 13648 chars"
+    "message": "Fetched 13520 chars"
   },
   {
     "status": "success",
     "source": "Gorilla vs. Bear",
-    "message": "Fetched 4780 chars"
+    "message": "Fetched 4876 chars"
   },
   {
     "status": "success",
@@ -137,11 +137,11 @@
   {
     "status": "success",
     "source": "It's Psychedelic Baby Magazine",
-    "message": "Fetched 5210 chars"
+    "message": "Fetched 5200 chars"
   },
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8290 chars"
+    "message": "Fetched 8591 chars"
   }
 ]
