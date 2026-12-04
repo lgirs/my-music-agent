@@ -2,22 +2,22 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 6135 chars"
+    "message": "Fetched 5759 chars"
   },
   {
     "status": "success",
     "source": "Twangville",
-    "message": "Fetched 5811 chars"
+    "message": "Fetched 5630 chars"
   },
   {
     "status": "success",
     "source": "Revolver Magazine",
-    "message": "Fetched 2647 chars"
+    "message": "Fetched 2507 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7315 chars"
+    "message": "Fetched 7237 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14046 chars"
+    "message": "Fetched 14830 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 11198 chars"
+    "message": "Fetched 11956 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 13832 chars"
+    "message": "Fetched 13929 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 4040 chars"
+    "message": "Fetched 3944 chars"
   },
   {
     "status": "error",
@@ -77,17 +77,17 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 7870 chars"
+    "message": "Fetched 7836 chars"
   },
   {
     "status": "success",
     "source": "Invisible Oranges",
-    "message": "Fetched 5900 chars"
+    "message": "Fetched 5928 chars"
   },
   {
     "status": "success",
     "source": "Heavy Blog is Heavy (HBIH)",
-    "message": "Fetched 2565 chars"
+    "message": "Fetched 2564 chars"
   },
   {
     "status": "success",
@@ -100,34 +100,34 @@
     "message": "Fetched 6922 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Profane Existence",
-    "message": "502 Server Error: Bad Gateway for url: https://profaneexistence.com/"
+    "message": "Fetched 283 chars"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "Aquarium Drunkard",
-    "message": "Fetched 11437 chars"
+    "message": "HTTPSConnectionPool(host='aquariumdrunkard.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aquariumdrunkard.com', port=443) at 0x724801a8e0e0>, 'Connection to aquariumdrunkard.com timed out. (connect timeout=15)'))"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 7992 chars"
+    "message": "Fetched 8195 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4223 chars"
+    "message": "Fetched 4195 chars"
   },
   {
     "status": "success",
     "source": "Illustrate Magazine",
-    "message": "Fetched 13520 chars"
+    "message": "Fetched 13711 chars"
   },
   {
     "status": "success",
     "source": "Gorilla vs. Bear",
-    "message": "Fetched 4876 chars"
+    "message": "Fetched 5015 chars"
   },
   {
     "status": "success",
@@ -137,11 +137,11 @@
   {
     "status": "success",
     "source": "It's Psychedelic Baby Magazine",
-    "message": "Fetched 5200 chars"
+    "message": "Fetched 5175 chars"
   },
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8591 chars"
+    "message": "Fetched 8520 chars"
   }
 ]
