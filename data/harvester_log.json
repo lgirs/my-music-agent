@@ -2,22 +2,22 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 5759 chars"
+    "message": "Fetched 5751 chars"
   },
   {
     "status": "success",
     "source": "Twangville",
-    "message": "Fetched 5630 chars"
+    "message": "Fetched 9535 chars"
   },
   {
     "status": "success",
     "source": "Revolver Magazine",
-    "message": "Fetched 2507 chars"
+    "message": "Fetched 2479 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7237 chars"
+    "message": "Fetched 7475 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14830 chars"
+    "message": "Fetched 14779 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 11956 chars"
+    "message": "Fetched 12374 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 13929 chars"
+    "message": "Fetched 13718 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3944 chars"
+    "message": "Fetched 3907 chars"
   },
   {
     "status": "error",
@@ -77,7 +77,7 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 7836 chars"
+    "message": "Fetched 7525 chars"
   },
   {
     "status": "success",
@@ -105,14 +105,14 @@
     "message": "Fetched 283 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Aquarium Drunkard",
-    "message": "HTTPSConnectionPool(host='aquariumdrunkard.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aquariumdrunkard.com', port=443) at 0x724801a8e0e0>, 'Connection to aquariumdrunkard.com timed out. (connect timeout=15)'))"
+    "message": "Fetched 11289 chars"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8195 chars"
+    "message": "Fetched 8132 chars"
   },
   {
     "status": "success",
@@ -122,7 +122,7 @@
   {
     "status": "success",
     "source": "Illustrate Magazine",
-    "message": "Fetched 13711 chars"
+    "message": "Fetched 13831 chars"
   },
   {
     "status": "success",
@@ -142,6 +142,6 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8520 chars"
+    "message": "Fetched 8578 chars"
   }
 ]
