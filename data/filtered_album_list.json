@@ -1,352 +1,394 @@
 [
   {
+    "artist": "Book of Wyrms",
+    "album": "Megacelestial",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Virginia retro psych-doom rockers Book of Wyrms fit well within your taste for heavy, sludge, and alternative-adjacent genres, offering a psychedelic stoner rock approach with artistic merit."
+  },
+  {
+    "artist": "Sergeant Thunderhoof",
+    "album": "Hot Hits, Heavy Hooves",
+    "relevance_score": 80,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "UK psych-doom outfit Sergeant Thunderhoof delivering a full-length release of covers fits the heavier and doom-adjacent underground sounds you enjoy."
+  },
+  {
     "artist": "Naiite",
     "album": "Risuka",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as grindforce/grindcore unleashing the 'chaos beast', aligning well with your affinity for extreme, aggressive underground music like Full of Hell and Converge."
-  },
-  {
-    "artist": "Stormruler",
-    "album": "Morning Nautical Twilight",
-    "relevance_score": 80,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "A black metal fantasy narrative detailing the fall and resurgence of a realm, fitting your taste for extreme metal with artistic narrative depth."
-  },
-  {
-    "artist": "Salvation",
-    "album": "Quotas",
-    "relevance_score": 82,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "A Chicago noise rock trio explicitly tagged with grunge and noise-rock, fitting your affinity for raw, alternative-adjacent, and abrasive rock."
+    "reasoning": "Described as grindforce unleashing the chaos beast, this release fits your taste in extreme metal and hardcore adjacent subgenres."
   },
   {
     "artist": "Arlo McKinley",
     "album": "Untitled",
-    "relevance_score": 82,
+    "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Arlo McKinley's work, drawing from personal experience and connecting traditional country with the darker corners of independent rock, aligns well with your taste for emotive Americana and indie rock."
+    "reasoning": "The review connects Arlo McKinley and Jason Molina, noting a 'musical and emotional connection' and positioning them in 'the darker corners of independent rock,' which aligns with your taste for emotional depth and alt-country/americana roots."
   },
   {
-    "artist": "Guillem Peeters",
-    "album": "Eterna",
-    "relevance_score": 82,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as lonesome, languid rock probing extreme introversion, dissociation, and disconnection, which aligns well with your taste for emotional depth and alternative/indie songwriting."
-  },
-  {
-    "artist": "serpentwithfeet",
-    "album": "sentinel",
+    "artist": "Brother Starling",
+    "album": "The World We Broke",
     "relevance_score": 75,
     "decision": "REVIEW_MANUALLY",
-    "reasoning": "The artist returns to more experimental terrain on an EP, offering a unique artistic pivot that fits your appreciation for music with artistic value."
+    "reasoning": "Tagged under Americana, Indie Rock, and Rock with thematic introspective framing matching your interest in artistic value within rock and folk subgenres."
+  },
+  {
+    "artist": "Power Trip",
+    "album": "U.S. headline tour",
+    "relevance_score": 85,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Power Trip aligns with your love for hardcore, metal, and heavy festival-circuit acts, and they are enlisting 200 Stab Wounds and Nails for their tour, matching your extreme and punk-leaning tastes."
+  },
+  {
+    "artist": "Loathe",
+    "album": "North American headline tour",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Loathe represents a great fit for your alternative rock, metal, and sludge/post-metal crossover tastes, especially with support from acts like Lip Critic and Truck Violence."
+  },
+  {
+    "artist": "Baroness",
+    "album": "preshow ritual",
+    "relevance_score": 80,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Baroness strongly fits your sludge, alternative rock, and metal palette (resonating with your appreciation for bands like Mastodon and Deftones)."
+  },
+  {
+    "artist": "Rockie Rode",
+    "album": "Babylon",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "The review describes the album as carving out a unique vision of Americana, lacing loner anthems with 'wit, sentimentality, and a brutal sense of humor,' aligning well with your affinity for rich folk and Americana storytelling."
+  },
+  {
+    "artist": "American Music Club",
+    "album": "Everclear",
+    "relevance_score": 90,
+    "decision": "LIKE_IMMEDIATELY",
+    "reasoning": "Described as an 'extraordinary breakthrough, a deathly yet warmhearted \u201990s rock album that sounds like it\u2019s coming apart at the seams,' hitting the exact notes of emotional depth and raw alternative/rock vulnerability you appreciate."
+  },
+  {
+    "artist": "Pearl Jam",
+    "album": "Yield",
+    "relevance_score": 92,
+    "decision": "LIKE_IMMEDIATELY",
+    "reasoning": "As one of your all-time favorite artists, this retrospective look highlights its nature as a 'daring and emotionally complicated' album born from resilience, directly appealing to your grunge and alternative rock criteria."
+  },
+  {
+    "artist": "Spacemen 3",
+    "album": "The Perfect Prescription",
+    "relevance_score": 85,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Highlighted as a 'mythically drugged-out method of divine transport' psychedelic rock classic, matching your appetite for uncompromising, deeply atmospheric artistic statements."
+  },
+  {
+    "artist": "The Chicks",
+    "album": "Taking the Long Way",
+    "relevance_score": 83,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as an 'iconoclastic... embattled and cathartic' album, carrying the emotional depth and defiance that fits well alongside your taste in Americana and folk-adjacent storytelling."
+  },
+  {
+    "artist": "Steve Hackett",
+    "album": "Through A Sea Of Flames",
+    "relevance_score": 75,
+    "decision": "REVIEW_MANUALLY",
+    "reasoning": "Steve Hackett's upcoming 31st solo album is mentioned, aligning with prog/art-rock roots and artistic merit, worth a manual check despite brief description."
+  },
+  {
+    "artist": "The Black Crowes",
+    "album": "A Pound Of Feathers",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "The Black Crowes are listed as one of your reference artists, and their album 'A Pound Of Feathers' won Best Album of 2026."
+  },
+  {
+    "artist": "Asthen",
+    "album": "Limerence",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "The review highlights nuanced and heart-chilling melodies within a blackgaze framework, showing artistic depth and emotional resonance that fits your tastes."
+  },
+  {
+    "artist": "Silent Feeble Cries",
+    "album": "The Great Sea",
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as balancing the naked rage of black metal with the somberness of doom, utilizing clean vocals and electronica. It's noted as powerful, emotive, and conveying a strong sense of isolation."
+  },
+  {
+    "artist": "Vermianaevus",
+    "album": "Vermianaevus",
+    "relevance_score": 85,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Created a landscape of isolation and existential depth, pushing a sense of despair and artistic bleakness that aligns well with your taste for extreme, atmospheric music."
   },
   {
     "artist": "Omnikoloss",
     "album": "Quantum Fleshdrive",
-    "relevance_score": 85,
+    "relevance_score": 86,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Blends traditional black metal with layers of electronica to give the sound a cold, wrathful edge, pointing to innovative directions for the genre."
+    "reasoning": "Praised for evolving the black metal genre by layering in electronica to give the sound a cold, wrathful edge, pointing to an innovative direction."
   },
   {
     "artist": "New Skies",
-    "album": "New Skies",
-    "relevance_score": 82,
+    "album": "Landmarks",
+    "relevance_score": 84,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as a veritable tapestry of different emotions intricately woven from contrasting feelings, shifting moods, and competing states, moving far beyond standard post-rock."
+    "reasoning": "Described as an intricate tapestry of different emotions intricately woven from contrasting feelings, shifting moods, and an evolving emotional narrative within post-rock."
   },
   {
     "artist": "Kurogoku",
     "album": "Enterre Vivant",
-    "relevance_score": 80,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Tempers the aggression and rage of black metal with delicate melodies using piano, keyboards, and flute, forming a smooth, dangerous core."
-  },
-  {
-    "artist": "Iron Altar",
-    "album": "From the Bones of the Earth",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Devastatingly heavy, emotionally and physically, featuring subtle progressive elements and a deep sense of pain and unrelenting intensity."
-  },
-  {
-    "artist": "Maunah",
-    "album": "Hjarta",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Features non-lexical vocals, stunning delivery, and melodic doom that add up to a profound and emotive album."
-  },
-  {
-    "artist": "Wizards of Wiznan",
-    "album": "The Death of What Could Have Been",
     "relevance_score": 83,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Takes desolation to a deeper, almost dimensional definition with a frightful, frigid atmosphere and stark emotional depth."
-  },
-  {
-    "artist": "Manes",
-    "album": "To Burn is to Shine",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Explores dark, bleak themes of psychological collapse and social decay, twisting fringe electronic music with poison, darkness, and anguish."
+    "reasoning": "Tempered raw black metal aggression with melodies using piano, keyboards, and flute, forming a smooth core that is 'as pretty as it is dangerous'."
   },
   {
     "artist": "Queens of the Stone Age",
     "album": "Perfecth",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "The review scores it a B+ and touches on the band putting themselves back together, aligning well with your alternative rock and hard rock tastes."
+    "reasoning": "Featured in music reviews with a B+ rating, aligning well with your alternative rock and heavy rock preferences."
   },
   {
     "artist": "Fontaines D.C.",
     "album": "Dopamine Chamber",
     "relevance_score": 88,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as a 'new wave horror show' and receiving a B+, fitting your taste for alternative rock, post-punk, and edgy artistic aesthetics."
+    "reasoning": "Described as a 'new wave horror show' in reviews, matching your taste for post-punk, alternative rock, and unique artistic concepts."
   },
   {
     "artist": "Mastodon",
     "album": "Marrow Deep",
     "relevance_score": 92,
     "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Scored an A and described as the 'thunderous eruption of a new era,' directly matching your preference for extreme metal, sludge, and heavy, artistic music."
-  },
-  {
-    "artist": "The Distillers",
-    "album": "Black Daffodils",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "A long-awaited return for the punk/alternative band releasing their first album in 24 years, highly relevant to your punk rock and alternative criteria."
-  },
-  {
-    "artist": "King Buffalo",
-    "album": "Doomsayer",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "King Buffalo aligns well with your taste for heavy, atmospheric rock and sludge/doom adjacent sounds, and the Blabbermouth review score indicates a strong release worthy of attention."
-  },
-  {
-    "artist": "Breaking Benjamin",
-    "album": "Endless",
-    "relevance_score": 75,
-    "decision": "REVIEW_MANUALLY",
-    "reasoning": "Breaking Benjamin announced their first new album in eight years, titled 'Endless'. While stadium rock/alternative rock fits your broader tastes, this requires manual review as no specific sonic descriptors were provided in the text."
-  },
-  {
-    "artist": "The Pretty Reckless",
-    "album": "Dear God",
-    "relevance_score": 70,
-    "decision": "REVIEW_MANUALLY",
-    "reasoning": "Described as embracing 'self-exploration and personal growth' with a 'lived-in' feel, aligning somewhat with alternative rock/stadium rock preferences, though leaning slightly toward generic praise."
-  },
-  {
-    "artist": "Aodon",
-    "album": "Khamsin",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "The review describes their sound as growing steadily lusher and emotionally rich, navigating the spectrum of post-black metal between ferocious grandiosity and intense expansiveness, fitting your criteria for atmospheric and emotionally resonant extreme music."
-  },
-  {
-    "artist": "Lily of the Valley",
-    "album": "Adorn the Earth",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Described as a post-hardcore, post-metal, and sludge record that is so emotionally impactful it borders on unlistenable, comparing favorably in emotional depth and intensity to bands like Amenra and Deafheaven."
-  },
-  {
-    "artist": "Artificial Brain",
-    "album": "Antillia",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Artificial Brain's cerebral, progressive, and death metal stylings deeply align with your taste for extreme metal that pushes artistic boundaries."
-  },
-  {
-    "artist": "Weerzin",
-    "album": "Tunnelboor",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as a 'blackened punk group', this hits the exact intersection of punk rock and extreme metal subgenres that you enjoy."
+    "reasoning": "Reviewed as 'the thunderous eruption of a new era' with an A rating, perfectly fitting your love for heavy metal, extreme metal, and sludge."
   },
   {
     "artist": "Cave Sermon",
     "album": "Deeply Personal Sounds",
-    "relevance_score": 92,
+    "relevance_score": 90,
     "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Described as taking a freewheeling approach to black metal and injecting it with strange, powerful, and satisfying sounds and influences, which strongly aligns with your taste for extreme metal and artistic risk-taking."
+    "reasoning": "Described as an experimental metal project that deserves exceptionally high praise, fitting your taste for challenging, extreme, and avant-garde sub-genres."
+  },
+  {
+    "artist": "Dissimulator",
+    "album": "Artifice Dissolves",
+    "relevance_score": 85,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Featured with 'whirring, violent riffs, deathly and vocoded vocals, and mechanically technical compositions'\u2014aligning well with your taste for extreme metal and technical innovation."
+  },
+  {
+    "artist": "The Death of Money",
+    "album": "Heads of the Valleys",
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "A fascinating intersection of doom, post-metal, sludge, and gothic music from a band twenty years into their career, directly matching your sludge and post-metal criteria."
+  },
+  {
+    "artist": "Umbra Conscientia",
+    "album": "The Shine of Thagirion",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Black metal album invoking esoteric and complex themes ('complicates, distorts, de-centers, and fragments'), appealing to your taste for extreme metal with artistic depth."
+  },
+  {
+    "artist": "Haxprocess",
+    "album": "Endlessly Flowing Cascades of Grief",
+    "relevance_score": 85,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as playing a 'special brew of protean progressive death metal', matching your preference for complex and extreme musical ideas."
+  },
+  {
+    "artist": "Weerzin",
+    "album": "Tunnelboor",
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as a blackened punk group, aligning directly with your taste for punk rock, extreme metal, and unique genre fusions."
+  },
+  {
+    "artist": "Lucerne Hammer",
+    "album": "Spell of Rain",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Featured as a long-awaited debut full-length from the metal underground with strong thematic depth, fitting your preference for discovering new heavy acts with artistic merit."
+  },
+  {
+    "artist": "Cave Sermon",
+    "album": "Deeply Personal Sounds",
+    "relevance_score": 90,
+    "decision": "LIKE_IMMEDIATELY",
+    "reasoning": "The album takes a freewheeling approach to black metal and injects it with strange, powerful, and satisfying sounds and influences, aligning well with extreme metal and artistic ambition."
   },
   {
     "artist": "Great Falls",
     "album": "Rotten to the Core",
-    "relevance_score": 88,
+    "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Featured in a noise rock roundup ('Rotten to the Core') alongside heavy, abrasive acts, matching your affinity for sludge, noise rock, and heavy artistic merit."
-  },
-  {
-    "artist": "False Body",
-    "album": "Rotten to the Core",
-    "relevance_score": 88,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Featured in the noise rock roundup, aligning well with your interest in abrasive, aggressive, and underground rock/metal subgenres."
+    "reasoning": "Featured in the noise rock round-up, tying into your affinity for sludge, heavy noise, and abrasive underground guitar music."
   },
   {
     "artist": "God Mother",
     "album": "Rotten to the Core",
-    "relevance_score": 88,
+    "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Featured in the noise rock roundup, fitting your taste for extreme, high-energy, and aggressive music."
+    "reasoning": "Featured as part of the noise rock round-up, matching your taste for aggressive, extreme, and intense punk/metal crossover sounds."
   },
   {
     "artist": "Gilla Band",
     "album": "Rotten to the Core",
     "relevance_score": 90,
     "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Gilla Band represents uncompromising, abrasive, and challenging noise rock/post-punk, perfectly fitting your criteria for artistic innovation and intensity."
+    "reasoning": "Gilla Band's caustic, uncompromising noise-rock fits heavily into your appreciation for artistic challenge and abrasive alternative sounds."
   },
   {
     "artist": "Parius",
     "album": "Alchestronomy",
-    "relevance_score": 85,
+    "relevance_score": 80,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as a metallic prog-rock opera for the ages, offering the ambition and artistic depth you look for."
+    "reasoning": "Described as a metallic prog-rock opera for the ages, appealing to your taste for complex, ambitious rock and metal."
   },
   {
     "artist": "Aodon",
     "album": "Khasmin",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Presented as abrasive metal delivered in a strangely subdued way, hitting the criteria for unique artistic execution in extreme metal."
+    "reasoning": "Presented as abrasive metal in a strangely subdued way, hitting the exact notes of cerebral and extreme metal you enjoy."
   },
   {
     "artist": "Thy Catafalque",
     "album": "XIII: S\u00e1rga erd\u0151",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Thy Catafalque is known for boundary-pushing, highly creative extreme metal and avant-garde experimentation, matching your demand for artistic value and unique fusion."
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Thy Catafalque's avant-garde and experimental approach to extreme metal strongly matches your criteria for artistic value and unique fusion."
   },
   {
     "artist": "Konvent",
     "album": "Firesky",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Konvent plays crushing doom/sludge metal, directly aligning with your taste for heavy, slow, and atmospheric extremes like Primitive Man and Amenra."
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Konvent plays heavy, oppressive doom/death metal that aligns directly with your affinity for sludge, extreme metal, and heavy underground sounds."
   },
   {
     "artist": "Cult of Luna",
     "album": "In the Shadow of Your Shadow",
-    "relevance_score": 92,
+    "relevance_score": 90,
     "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Cult of Luna represents visionary, emotionally heavy post-metal/sludge, perfectly fitting your core musical preferences."
+    "reasoning": "Cult of Luna's monumental post-metal/sludge soundscapes fit right in with your heavy, atmospheric, and emotionally deep musical tastes."
   },
   {
-    "artist": "Billiam",
-    "album": "Open Comma Vault",
-    "relevance_score": 82,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as blown-out, catchy punk rock with angular touches similar to the first wave of UK post-punk, matching your punk and post-punk preferences."
-  },
-  {
-    "artist": "Gossip Collar",
-    "album": "Eaten of Worms",
+    "artist": "Useless Eaters",
+    "album": "Music for Clout",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "A dark punk release featuring melodic and melancholic punk with driven vocals, aligning well with your alternative rock and punk tastes."
+    "reasoning": "Described as lo-fi garage punk cranked up with surreal, out-of-context samples and crispy drum machines, aligning well with your taste for punk rock and innovative fusion."
+  },
+  {
+    "artist": "Basilisko",
+    "album": "Basilisko",
+    "relevance_score": 82,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Plays a gothic-tinged post-punk with medieval aesthetics, offering a distinct artistic vibe that fits your alternative and post-punk interests."
+  },
+  {
+    "artist": "Kontrola W.",
+    "album": "Bossa Nova",
+    "relevance_score": 80,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Inspired by off-center US/UK art-punk and new wave bands of the early '80s who rejected traditional solos, matching your appreciation for artistic merit and punk history."
   },
   {
     "artist": "Aerial M",
     "album": "The Peel Sessions",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as an 'essential document' delivering that 'elusive post-Slint high \u2013 a full band treatment of ominous, thundering post-rock,' which aligns strongly with your taste for post-rock, alternative, and sludge/grunge-adjacent genres."
+    "reasoning": "A monumental post-rock document from David Pajo, described as an essential fix for seekers of 'ominous, thundering post-rock' with connections to Slint."
   },
   {
     "artist": "Osamu Kitajima",
     "album": "Benzaiten",
+    "relevance_score": 88,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as eclectic and unmoored, colliding Japanese folk traditions, psychedelia, and primitive electronics in an astral expanse, appealing to fans of adventurous psych and folk fusions."
+  },
+  {
+    "artist": "Makaya McCraven",
+    "album": "Four EPs",
     "relevance_score": 82,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as 'eclectic and unmoored,' where 'Japanese folk traditions, psychedelia and primitive electronics collide and converge,' featuring fuzz guitar and moving between pastoral reverie and astral expanse, fitting your appreciation for artistic challenge and unique fusion."
+    "reasoning": "Features cuts that vibrate with 'unpredictable energy' as musicians explore propulsive grooves, aligning well with your interest in dynamic, boundary-pushing improvisation."
+  },
+  {
+    "artist": "Lola Woch",
+    "album": "Lucid for Warbler",
+    "relevance_score": 84,
+    "decision": "ADD_TO_PLAYLIST",
+    "reasoning": "Described as a unique DIY outsider pop record with a low-fidelity, low-budget, and low-density ethos, drawing inspiration from Mark Hollis and Arthur Russell."
   },
   {
     "artist": "Boris With Michio Kurihara",
     "album": "Live At Fever 20181229",
-    "relevance_score": 90,
+    "relevance_score": 92,
     "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "Features Boris, a band known for boundary-crossing heavy music, sludge, and psych, in collaboration with Michio Kurihara. Highly relevant to your extreme metal, sludge, and psych interests, especially given Boris's inclusion among your favourite sounds."
-  },
-  {
-    "artist": "H\u00fcsker D\u00fc",
-    "album": "Warehouse: Songs and Stories",
-    "relevance_score": 90,
-    "decision": "LIKE_IMMEDIATELY",
-    "reasoning": "A foundational punk/alternative rock milestone featuring the 'contradictions, ambitions and flashes of brilliance' of a classic band, perfectly matching your punk rock and alternative criteria."
+    "reasoning": "A collaboration between Japanese psych/heavy music icons Boris and Michio Kurihara, known for boundary-crossing heaviness that skirts metal, prog, and psychedelia without getting boxed in."
   },
   {
     "artist": "Theoxenia",
     "album": "Two",
-    "relevance_score": 80,
+    "relevance_score": 83,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Explores traditional music from the deep south and Greece, sounding like a 'weirdly intoxicating amalgam' that makes a place for divine inspiration through 'long meditative drones' and folky transcendence."
+    "reasoning": "Dave Shuford's project blending deep south traditional music and Greek folk into a weirdly intoxicating amalgam of long meditative drones and folky transcendence."
   },
   {
-    "artist": "Northlane",
-    "album": "Anemoia",
+    "artist": "Robots In Love",
+    "album": "I\u2019m Falling",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Featured in a dedicated review on the site, Northlane's modern heavy/alternative edge fits your taste for challenging and heavy sonic exploration."
+    "reasoning": "The review highlights a blend of industrial, dark electro, goth, and progressive influences with raw emotional intensity, matching your taste for dark, heavy, and atmospheric alternative sounds."
   },
   {
-    "artist": "Wayfarer",
-    "album": "Riders of the Setting Sun",
+    "artist": "Watch Me Die Inside",
+    "album": "Erebus",
     "relevance_score": 88,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Wayfarer's unique Americana-infused extreme metal/black metal hybrid deeply aligns with your appreciation for sludge, extreme metal, and americana crossovers."
+    "reasoning": "Described as blending modern metal with cinematic darkness, electronic textures, and melancholic atmospheres, exploring inner conflict and psychological fragments, perfectly aligning with your extreme metal and sludge-adjacent preferences."
   },
   {
-    "artist": "Cafe De Anatolia",
-    "album": "Ekt\u0101",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as a meditation on oneness uniting ancient traditions and modern sound across multiple global regions, aligning well with your interest in unique fusions and artistic depth."
+    "artist": "Telethia",
+    "album": "Ashes For The Living, Flowers For The Dead",
+    "relevance_score": 90,
+    "decision": "LIKE_IMMEDIATELY",
+    "reasoning": "Born out of sudden personal loss and framed as a deeply personal work transforming buried emotions into heavy, cathartic music, this directly hits your criteria for emotional depth and artistic weight."
   },
   {
     "artist": "Helen",
     "album": "Linda's Head",
     "relevance_score": 85,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Liz Harris's dream pop band Helen returns with a new LP on Kranky, appealing to your taste for atmospheric, artistic alternative music."
+    "reasoning": "Liz Harris's dream pop band Helen returns with a new LP on Kranky, appealing to your taste for atmospheric, textured alternative and indie rock with artistic merit."
   },
   {
     "artist": "The Crying Nudes",
     "album": "DJ",
     "relevance_score": 82,
     "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Described as an 'ethereal/ephemeral 13-minute masterpiece' and a 'gorgeous and heartbreaking new breakup record' involving Fine and Dean Blunt, carrying strong artistic merit."
+    "reasoning": "Described as an 'ethereal/ephemeral 13-minute masterpiece' and a 'gorgeous and heartbreaking new breakup record' involving Fine and Dean Blunt, aligning with your interest in unconventional, emotionally deep alternative music."
   },
   {
-    "artist": "Stick Men",
-    "album": "Let's THRAK Again",
-    "relevance_score": 85,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Featuring members connected to King Crimson and complex progressive/experimental rock structures, this matches your taste for cerebral and unconventional rock music."
+    "artist": "EVA X",
+    "album": "TURBOPINK",
+    "relevance_score": 75,
+    "decision": "REVIEW_MANUALLY",
+    "reasoning": "The album is described as 'Industrial Pop' with a beat you can feel through the floor, offering a darker industrial edge that aligns with your taste for electronic fusions and alternative sounds, though it leans towards pop sensibilities."
   },
   {
-    "artist": "Supercolony",
-    "album": "Supercolony",
-    "relevance_score": 88,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "A doom metal album about ants by a Texas baritone guitar/drums duo, aligning strongly with your affinity for extreme metal, sludge, and heavy, unconventional concepts."
-  },
-  {
-    "artist": "Starcrawler",
-    "album": "Kick Me",
-    "relevance_score": 82,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "Los Angeles rock band known for high-energy, gritty punk/alternative rock leanings that align well with your taste in raw, energetic modern rock."
-  },
-  {
-    "artist": "Dancing Plague",
-    "album": "Endlessness",
-    "relevance_score": 80,
-    "decision": "ADD_TO_PLAYLIST",
-    "reasoning": "The new album 'Endlessness' is announced alongside descriptions capturing obsessive, atmospheric romantic synthpop tension, fitting well with alternative/darkwave sensibilities."
+    "artist": "Seahorse",
+    "album": "Watch a Seahorse Give Birth",
+    "relevance_score": 70,
+    "decision": "REVIEW_MANUALLY",
+    "reasoning": "A post-punk debut EP from Kyiv bringing underground post-punk revival stylings to streaming, fitting your appreciation for alternative and post-punk genres."
   }
 ]
