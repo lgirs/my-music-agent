@@ -2,7 +2,7 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 6336 chars"
+    "message": "Fetched 5981 chars"
   },
   {
     "status": "success",
@@ -10,14 +10,14 @@
     "message": "Fetched 8957 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Revolver Magazine",
-    "message": "403 Client Error: Forbidden for url: https://www.revolvermag.com/"
+    "message": "Fetched 2442 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7607 chars"
+    "message": "Fetched 7557 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14404 chars"
+    "message": "Fetched 14403 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 11302 chars"
+    "message": "Fetched 10850 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 13915 chars"
+    "message": "Fetched 13882 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3675 chars"
+    "message": "Fetched 3655 chars"
   },
   {
     "status": "error",
@@ -65,9 +65,9 @@
     "message": "403 Client Error: Forbidden for url: https://www.rateyourmusic.com/"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "AltCorner",
-    "message": "Fetched 5512 chars"
+    "message": "403 Client Error: Forbidden for url: https://altcorner.com/"
   },
   {
     "status": "error",
@@ -77,12 +77,12 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 8181 chars"
+    "message": "Fetched 7821 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Invisible Oranges",
-    "message": "403 Client Error: Forbidden for url: https://www.invisibleoranges.com/"
+    "message": "Fetched 4842 chars"
   },
   {
     "status": "success",
@@ -95,9 +95,9 @@
     "message": "Fetched 7785 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Maximum Rocknroll (MRR)",
-    "message": "HTTPSConnectionPool(host='maximumrocknroll.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='maximumrocknroll.com', port=443) at 0x7efd9cd93b80>, 'Connection to maximumrocknroll.com timed out. (connect timeout=15)'))"
+    "message": "Fetched 6477 chars"
   },
   {
     "status": "success",
@@ -105,19 +105,19 @@
     "message": "Fetched 283 chars"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "Aquarium Drunkard",
-    "message": "Fetched 10926 chars"
+    "message": "HTTPSConnectionPool(host='aquariumdrunkard.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aquariumdrunkard.com', port=443) at 0x7f5706be42b0>, 'Connection to aquariumdrunkard.com timed out. (connect timeout=15)'))"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8686 chars"
+    "message": "Fetched 8765 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4381 chars"
+    "message": "Fetched 4349 chars"
   },
   {
     "status": "success",
@@ -142,6 +142,6 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8251 chars"
+    "message": "Fetched 8174 chars"
   }
 ]
