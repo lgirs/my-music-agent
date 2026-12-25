@@ -7,17 +7,17 @@
   {
     "status": "success",
     "source": "Twangville",
-    "message": "Fetched 9282 chars"
+    "message": "Fetched 9751 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Revolver Magazine",
-    "message": "403 Client Error: Forbidden for url: https://www.revolvermag.com/"
+    "message": "Fetched 2442 chars"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7508 chars"
+    "message": "Fetched 7519 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14146 chars"
+    "message": "Fetched 14484 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 10987 chars"
+    "message": "Fetched 10331 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 14196 chars"
+    "message": "Fetched 13973 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3928 chars"
+    "message": "Fetched 3636 chars"
   },
   {
     "status": "error",
@@ -65,9 +65,9 @@
     "message": "403 Client Error: Forbidden for url: https://www.rateyourmusic.com/"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "AltCorner",
-    "message": "Fetched 5447 chars"
+    "message": "403 Client Error: Forbidden for url: https://altcorner.com/"
   },
   {
     "status": "error",
@@ -77,12 +77,12 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 8205 chars"
+    "message": "Fetched 7248 chars"
   },
   {
-    "status": "error",
+    "status": "success",
     "source": "Invisible Oranges",
-    "message": "403 Client Error: Forbidden for url: https://www.invisibleoranges.com/"
+    "message": "Fetched 4888 chars"
   },
   {
     "status": "success",
@@ -107,12 +107,12 @@
   {
     "status": "success",
     "source": "Aquarium Drunkard",
-    "message": "Fetched 10985 chars"
+    "message": "Fetched 10823 chars"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 9000 chars"
+    "message": "Fetched 8860 chars"
   },
   {
     "status": "success",
@@ -142,6 +142,6 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8131 chars"
+    "message": "Fetched 8057 chars"
   }
 ]
