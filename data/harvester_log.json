@@ -1,8 +1,8 @@
 [
   {
-    "status": "error",
+    "status": "success",
     "source": "Decibel Magazine",
-    "message": "403 Client Error: Forbidden for url: https://www.decibelmagazine.com/"
+    "message": "Fetched 6151 chars"
   },
   {
     "status": "success",
@@ -17,7 +17,7 @@
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7519 chars"
+    "message": "Fetched 7440 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14484 chars"
+    "message": "Fetched 14668 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 10331 chars"
+    "message": "Fetched 10410 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 13973 chars"
+    "message": "Fetched 13805 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3636 chars"
+    "message": "Fetched 3528 chars"
   },
   {
     "status": "error",
@@ -77,7 +77,7 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 7248 chars"
+    "message": "Fetched 6397 chars"
   },
   {
     "status": "success",
@@ -112,12 +112,12 @@
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8860 chars"
+    "message": "Fetched 8915 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4145 chars"
+    "message": "Fetched 4094 chars"
   },
   {
     "status": "error",
@@ -142,6 +142,6 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8057 chars"
+    "message": "Fetched 8066 chars"
   }
 ]
