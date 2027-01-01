@@ -2,22 +2,22 @@
   {
     "status": "success",
     "source": "Decibel Magazine",
-    "message": "Fetched 5471 chars"
+    "message": "Fetched 5790 chars"
   },
   {
     "status": "success",
     "source": "Twangville",
-    "message": "Fetched 10818 chars"
+    "message": "Fetched 12744 chars"
   },
   {
-    "status": "success",
+    "status": "error",
     "source": "Revolver Magazine",
-    "message": "Fetched 40389 chars"
+    "message": "403 Client Error: Forbidden for url: https://www.revolvermag.com/"
   },
   {
     "status": "success",
     "source": "Pitchfork",
-    "message": "Fetched 7434 chars"
+    "message": "Fetched 7514 chars"
   },
   {
     "status": "error",
@@ -27,7 +27,7 @@
   {
     "status": "success",
     "source": "Louder Sound",
-    "message": "Fetched 14300 chars"
+    "message": "Fetched 13924 chars"
   },
   {
     "status": "success",
@@ -42,12 +42,12 @@
   {
     "status": "success",
     "source": "Metal Temple",
-    "message": "Fetched 10665 chars"
+    "message": "Fetched 10760 chars"
   },
   {
     "status": "success",
     "source": "Consequence of Sound",
-    "message": "Fetched 14050 chars"
+    "message": "Fetched 13927 chars"
   },
   {
     "status": "success",
@@ -57,7 +57,7 @@
   {
     "status": "success",
     "source": "Loudwire",
-    "message": "Fetched 3877 chars"
+    "message": "Fetched 3790 chars"
   },
   {
     "status": "error",
@@ -77,7 +77,7 @@
   {
     "status": "success",
     "source": "Angry Metal Guy",
-    "message": "Fetched 3424 chars"
+    "message": "Fetched 4501 chars"
   },
   {
     "status": "success",
@@ -107,17 +107,17 @@
   {
     "status": "success",
     "source": "Aquarium Drunkard",
-    "message": "Fetched 10609 chars"
+    "message": "Fetched 10263 chars"
   },
   {
     "status": "success",
     "source": "The Toilet Ov Hell",
-    "message": "Fetched 8627 chars"
+    "message": "Fetched 8641 chars"
   },
   {
     "status": "success",
     "source": "Distorted Sound Magazine",
-    "message": "Fetched 4250 chars"
+    "message": "Fetched 4268 chars"
   },
   {
     "status": "error",
@@ -142,6 +142,11 @@
   {
     "status": "success",
     "source": "Post-Punk.com",
-    "message": "Fetched 8014 chars"
+    "message": "Fetched 6440 chars"
+  },
+  {
+    "status": "success",
+    "source": "The Quietus",
+    "message": "Fetched 13217 chars"
   }
 ]
